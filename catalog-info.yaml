@@ -1,0 +1,9 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: nextjs-app
+  descritpion: A NextJS template that meets my personal standards
+spec:
+  type: website
+  lifecycle: experimental
+  owner: sav
