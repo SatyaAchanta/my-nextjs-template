@@ -1,7 +1,7 @@
 apiVersion: backstage.io/v1alpha1
 kind: Component
 metadata:
-  name: nextjs-app
+  name: nextjs-app # name changes here as per what we receive from template
   descritpion: A NextJS template that meets my personal standards
 spec:
   type: website
